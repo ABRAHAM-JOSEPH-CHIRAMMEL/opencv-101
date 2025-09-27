@@ -1,1 +1,3 @@
-# opencv-101
+
+  pip install opencv-python
+
